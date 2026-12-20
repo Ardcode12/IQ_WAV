@@ -1,0 +1,41 @@
+{
+  "name": "iqwave-frontend",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "eslint .",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@tanstack/react-query": "^5.83.0",
+    "@types/plotly.js-dist-min": "^2.3.4",
+    "axios": "^1.9.0",
+    "buffer": "^6.0.3",
+    "clsx": "^2.1.1",
+    "date-fns": "^4.1.0",
+    "plotly.js": "^2.35.3",
+    "plotly.js-dist-min": "^4.1.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-dropzone": "^14.3.8",
+    "react-plotly.js": "^2.6.0",
+    "react-router-dom": "^7.6.3",
+    "uplot": "^1.6.31",
+    "zustand": "^5.0.4"
+  },
+  "devDependencies": {
+    "@types/plotly.js": "^2.35.1",
+    "@types/react": "^19.1.8",
+    "@types/react-dom": "^19.1.6",
+    "@vitejs/plugin-react": "^4.5.2",
+    "eslint": "^9.29.0",
+    "typescript": "~5.8.3",
+    "vite": "^6.3.5"
+  },
+  "allowScripts": {
+    "esbuild@0.25.12": true
+  }
+}

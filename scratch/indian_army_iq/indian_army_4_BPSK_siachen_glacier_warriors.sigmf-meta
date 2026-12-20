@@ -1,0 +1,24 @@
+{
+  "global": {
+    "core:datatype": "cf32_le",
+    "core:sample_rate": 48000.0,
+    "core:version": "1.0.0",
+    "core:description": "Honoring the brave troops guarding the Siachen Glacier",
+    "core:author": "IQ_Wave Indian Army Signals"
+  },
+  "captures": [
+    {
+      "core:sample_start": 0,
+      "core:frequency": 0.0,
+      "core:datetime": "2026-09-11T22:50:00Z"
+    }
+  ],
+  "annotations": [
+    {
+      "core:sample_start": 0,
+      "core:sample_count": 48000,
+      "core:label": "BPSK",
+      "core:comment": "Message: Siachen Warriors - Guarding the Highest Battlefield on Earth at 20000 Feet"
+    }
+  ]
+}

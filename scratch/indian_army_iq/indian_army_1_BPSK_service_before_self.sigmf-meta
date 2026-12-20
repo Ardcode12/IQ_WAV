@@ -1,0 +1,24 @@
+{
+  "global": {
+    "core:datatype": "cf32_le",
+    "core:sample_rate": 48000.0,
+    "core:version": "1.0.0",
+    "core:description": "Official motto of the Indian Army (Seva Parmo Dharma)",
+    "core:author": "IQ_Wave Indian Army Signals"
+  },
+  "captures": [
+    {
+      "core:sample_start": 0,
+      "core:frequency": 0.0,
+      "core:datetime": "2026-09-11T22:50:00Z"
+    }
+  ],
+  "annotations": [
+    {
+      "core:sample_start": 0,
+      "core:sample_count": 21760,
+      "core:label": "BPSK",
+      "core:comment": "Message: Service Before Self - Indian Army"
+    }
+  ]
+}
